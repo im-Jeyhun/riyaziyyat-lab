@@ -2,10 +2,319 @@ window.COURSE = {
   "version": 1,
   "lessons": [
     {
+      "id": "b1",
+      "category": "Riyazi baza",
+      "title": "Ədədlər və dörd əməl",
+      "description": "5 konfetin var. Dostun 2 konfet verəndə 7 olur. Riyaziyyatda işarələr bu hərəkətləri qısa yazır: + artırır, − azaldır, × təkrar toplama, ÷ bərabər bölmə.",
+      "formula": "+ toplama · − çıxma · × vurma · ÷ bölmə",
+      "steps": [
+        "Əvvəl vurma və bölməni hesabla.",
+        "Sonra toplama və çıxmanı soldan sağa et."
+      ],
+      "example": [
+        "3 + 2 × 4",
+        "Əvvəl 2 × 4 = 8",
+        "Sonra 3 + 8 = 11"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b2",
+      "category": "Riyazi baza",
+      "title": "Mənfi ədədlər və mötərizələr",
+      "description": "Termometrdə sıfırdan aşağı temperatur mənfi ədəddir. Mötərizə isə “əvvəl məni hesabla” deməkdir.",
+      "formula": "(a+b)c = ac+bc;  −(a−b)=−a+b",
+      "steps": [
+        "Mötərizəni əvvəl hesabla və ya aç.",
+        "Mənfi işarəsi mötərizənin önündədirsə daxildəki işarələr dəyişir."
+      ],
+      "example": [
+        "−(3−5)",
+        "3−5 = −2",
+        "−(−2)=2"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b3",
+      "category": "Riyazi baza",
+      "title": "Kəsrlər",
+      "description": "Pizzanı 4 bərabər dilimə bölsək, 1 dilim 1/4, iki dilim 2/4 edir. Üstdəki ədəd neçə hissəni götürdüyümüzü göstərir.",
+      "formula": "a/b + c/b = (a+c)/b;  a/b × c/d = ac/bd",
+      "steps": [
+        "Toplama zamanı məxrəcləri eyniləşdir.",
+        "Vurmada surətləri və məxrəcləri ayrı vur.",
+        "Məxrəc sıfır ola bilməz."
+      ],
+      "example": [
+        "1/2 + 1/4",
+        "1/2 = 2/4",
+        "2/4 + 1/4 = 3/4"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b4",
+      "category": "Riyazi baza",
+      "title": "Qüvvətlər",
+      "description": "3² yazısı 3-ü iki dəfə vurmaq deməkdir: 3×3. Üstdəki kiçik ədəd neçə dəfə vurduğumuzu göstərir.",
+      "formula": "xᵐ · xⁿ = xᵐ⁺ⁿ;  xᵐ/xⁿ = xᵐ⁻ⁿ (x≠0)",
+      "steps": [
+        "Eyni əsas vurulursa üstləri topla.",
+        "Eyni əsas bölünürsə üstləri çıx.",
+        "x⁰=1 (x≠0), x⁻¹=1/x."
+      ],
+      "example": [
+        "x² · x³",
+        "x·x·x·x·x",
+        "x⁵"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b5",
+      "category": "Riyazi baza",
+      "title": "Kvadrat kök",
+      "description": "Bir kvadratın sahəsi 9-dursa, tərəfi 3-dür. Kök həmin tərəfi tapır. √9=3.",
+      "formula": "√x = x^(1/2), x≥0",
+      "steps": [
+        "Hansı mənfi olmayan ədədin kvadratı verilən ədəddir?",
+        "Kökün altı real ədədlərdə mənfi olmamalıdır.",
+        "√(x²)=|x|."
+      ],
+      "example": [
+        "√25",
+        "5×5=25",
+        "√25=5"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b6",
+      "category": "Riyazi baza",
+      "title": "x nədir? Sadə tənliklər",
+      "description": "x qapalı qutudakı naməlum ədəddir. Tərəzinin iki gözü kimi bərabərliyin iki tərəfinə eyni əməli etsən tarazlıq pozulmaz.",
+      "formula": "ax+b=c ⇒ x=(c−b)/a (a≠0)",
+      "steps": [
+        "x-i bir tərəfdə saxla.",
+        "Hər iki tərəfdən eyni ədədi çıx və ya əlavə et.",
+        "x-in əmsalına böl, cavabı yerinə yazıb yoxla."
+      ],
+      "example": [
+        "2x+3=11",
+        "2x=8",
+        "x=4",
+        "2×4+3=11"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b7",
+      "category": "Riyazi baza",
+      "title": "Loqarifm və e ədədi",
+      "description": "2-ni neçə dəfə vuranda 8 alınır? 2³=8. Loqarifm həmin üstü tapır: log₂8=3. ln isə əsası e olan loqarifmdir.",
+      "formula": "logₐb=c ⇔ aᶜ=b; ln e=1; ln 1=0",
+      "steps": [
+        "Əsas a>0 və a≠1, b>0 olmalıdır.",
+        "Loqarifmi qüvvət formasına çevir.",
+        "ln(xy)=ln x+ln y (x,y>0)."
+      ],
+      "example": [
+        "log₂8",
+        "2³=8",
+        "log₂8=3"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "b8",
+      "category": "Riyazi baza",
+      "title": "Sinus, kosinus, tangens",
+      "description": "Düzbucaqlı üçbucaqda bucağın qarşısındakı və yanındakı tərəflərin nisbətləri sin və cos adlanır. Törəmədə bu funksiyalar çox işlənir.",
+      "formula": "sin²x+cos²x=1; tg x=sin x/cos x; ctg x=cos x/sin x",
+      "steps": [
+        "sin 0=0, cos 0=1.",
+        "sin(π/2)=1, cos(π/2)=0.",
+        "π radian 180°-dir. Məxrəc sıfır olduqda tg və ya ctg təyin olunmur."
+      ],
+      "example": [
+        "sin²(π/2)+cos²(π/2)",
+        "1²+0²",
+        "1"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "f1",
+      "category": "Funksiya",
+      "title": "Funksiya nədir?",
+      "description": "Bir maşın təsəvvür et: içəri x ədədini qoyursan, maşın qaydasına uyğun y nəticəsini çıxarır. Eyni giriş həmişə eyni çıxış verir.",
+      "formula": "y=f(x); məsələn f(x)=2x+1",
+      "steps": [
+        "x girişdir.",
+        "f(x) qaydanı tətbiq etdikdə alınan çıxışdır.",
+        "Verilən x-i düsturda yerinə yaz."
+      ],
+      "example": [
+        "f(x)=2x+1",
+        "x=3 daxil et",
+        "f(3)=2×3+1=7"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "f2",
+      "category": "Funksiya",
+      "title": "Təyin oblastı və qiymətlər",
+      "description": "Maşına istənilən ədədi salmaq həmişə mümkün deyil. 1/x maşınına 0 daxil etmək olmaz. İcazəli girişlər təyin oblastı, alınan çıxışlar qiymətlər çoxluğudur.",
+      "formula": "1/x: x≠0; √x: x≥0; ln x: x>0",
+      "steps": [
+        "Məxrəc varsa sıfır olmasın.",
+        "Kvadrat kökün altı mənfi olmasın.",
+        "Loqarifmin daxilində müsbət ədəd olsun."
+      ],
+      "example": [
+        "f(x)=√(x−2)",
+        "x−2≥0",
+        "x≥2"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "f3",
+      "category": "Funksiya",
+      "title": "Qrafik necə oxunur?",
+      "description": "Qrafik xəritə kimidir. Üfüqi ox x, şaquli ox y-dir. (2,4) nöqtəsi sağa 2, yuxarı 4 getmək deməkdir.",
+      "formula": "(x,y) = (x,f(x))",
+      "steps": [
+        "x üçün bir neçə qiymət seç.",
+        "Hər biri üçün y hesabla.",
+        "Nöqtələri qrafikdə göstər."
+      ],
+      "example": [
+        "y=x²",
+        "x=−1,0,1,2",
+        "y=1,0,1,4",
+        "Nöqtələr parabola əmələ gətirir."
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "f4",
+      "category": "Funksiya",
+      "title": "Xətti, kvadratik və üstlü funksiyalar",
+      "description": "Xətti funksiya pilləkənin düz rampası kimi eyni sürətlə dəyişir. Kvadratik funksiya parabola, üstlü funksiya isə getdikcə sürətlə böyüyən əyri ola bilər.",
+      "formula": "y=ax+b; y=x²; y=2ˣ",
+      "steps": [
+        "Xətti funksiyada x-in üstü 1-dir.",
+        "Kvadratik funksiyada ən böyük üst 2-dir.",
+        "Üstlü funksiyada x qüvvətin üstündədir."
+      ],
+      "example": [
+        "y=2ˣ",
+        "x=0 → 1",
+        "x=1 → 2",
+        "x=2 → 4"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "l1",
+      "category": "Limit",
+      "title": "Limit nədir?",
+      "description": "Qapıya doğru addımlayırsan: əvvəl 1 metr, sonra 0,1 metr, sonra 0,01 metr qalıb. Qapıya yaxınlaşırsan. Limit də x yaxınlaşanda y-nin nəyə yaxınlaşdığını deyir.",
+      "formula": "lim(x→a) f(x)=L",
+      "steps": [
+        "x-i a-ya yaxın qiymətlərdə yoxla.",
+        "f(x)-in hansı ədədə yaxınlaşdığını müşahidə et.",
+        "Limit mütləq f(a)-ya bərabər deyil."
+      ],
+      "example": [
+        "f(x)=2x",
+        "x=1,9 → 3,8",
+        "x=1,99 → 3,98",
+        "x→2 olduqda f(x)→4"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "l2",
+      "category": "Limit",
+      "title": "Sağ və sol limit",
+      "description": "Eyni qapıya soldan və sağdan yaxınlaşmaq olar. Funksiya hər iki tərəfdən eyni ədədə yaxınlaşırsa, iki tərəfli limit var.",
+      "formula": "lim(x→a−) f(x)=lim(x→a+) f(x) ⇒ limit var",
+      "steps": [
+        "Soldan a-dan kiçik qiymətlər seç.",
+        "Sağdan a-dan böyük qiymətlər seç.",
+        "İki nəticə fərqlidirsə iki tərəfli limit yoxdur."
+      ],
+      "example": [
+        "f(x)=−1 (x<0), 1 (x≥0)",
+        "x→0−: −1",
+        "x→0+: 1",
+        "İki tərəfli limit yoxdur."
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "l3",
+      "category": "Limit",
+      "title": "Limit necə hesablanır?",
+      "description": "Çox vaxt x-in yaxınlaşdığı ədədi birbaşa yazmaq kifayətdir. 0/0 görsən, ifadəni sadələşdir: bu, hazır cavab deyil.",
+      "formula": "lim(x→a)(x²−a²)/(x−a)=2a",
+      "steps": [
+        "Əvvəl x=a yaz.",
+        "0/0 alınırsa ortaq vuruğu ixtisar et.",
+        "Sadələşmiş ifadədə x=a yaz."
+      ],
+      "example": [
+        "lim(x→2)(x²−4)/(x−2)",
+        "x²−4=(x−2)(x+2)",
+        "x≠2 üçün x+2",
+        "2+2=4"
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
+      "id": "l4",
+      "category": "Limit",
+      "title": "Kəsilməzlik",
+      "description": "Qələmi kağızdan qaldırmadan çəkə bildiyin hamar və ya qırılmayan xətt kəsilməzliyə yaxşı nümunədir. Dəqiq desək, funksiya nöqtədə təyin olunmalı və limit həmin qiymətə bərabər olmalıdır.",
+      "formula": "lim(x→a) f(x)=f(a)",
+      "steps": [
+        "f(a) mövcud olmalıdır.",
+        "İki tərəfli limit mövcud olmalıdır.",
+        "Limit və f(a) eyni olmalıdır."
+      ],
+      "example": [
+        "f(x)=x²",
+        "f(2)=4",
+        "lim(x→2)x²=4",
+        "x=2-də kəsilməzdir."
+      ],
+      "source": "Başlanğıc üçün əlavə izah · müəllim materiallarına hazırlıq",
+      "refs": []
+    },
+    {
       "id": "d1",
       "category": "Törəmə",
       "title": "Törəmə nədir?",
-      "description": "Törəmə funksiyanın dəyişmə sürətidir. Həndəsi mənası toxunanın bucaq əmsalı, fiziki mənası isə ani sürətdir.",
+      "description": "Maşının sürət göstəricisi bir anda nə qədər sürətlə getdiyini deyir. Törəmə də funksiyanın həmin andakı dəyişmə sürətidir.\n\nTörəmə funksiyanın dəyişmə sürətidir. Həndəsi mənası toxunanın bucaq əmsalı, fiziki mənası isə ani sürətdir.",
       "formula": "f′(x) = lim (f(x+h) − f(x))/h, h → 0",
       "steps": [
         "Funksiyanın artımını tap: Δy = f(x+h) − f(x).",
@@ -27,7 +336,7 @@ window.COURSE = {
       "id": "d2",
       "category": "Törəmə",
       "title": "Əsas törəmə qaydaları",
-      "description": "Qüvvət, sabit, cəm, hasil və nisbət qaydalarını öyrən.",
+      "description": "Törəmə almaq üçün bütün ifadəni limitlə hesablamaq lazım deyil. Qısa qaydalar var: x³ üçün 3 qabağa düşür, üst 1 azalır.\n\nQüvvət, sabit, cəm, hasil və nisbət qaydalarını öyrən.",
       "formula": "(C)′=0; (xⁿ)′=nxⁿ⁻¹; (uv)′=u′v+uv′; (u/v)′=(u′v−uv′)/v²",
       "steps": [
         "Hər toplananın törəməsini ayrıca tap.",
@@ -50,7 +359,7 @@ window.COURSE = {
       "id": "d3",
       "category": "Törəmə",
       "title": "Triqonometrik və mürəkkəb funksiyalar",
-      "description": "Mürəkkəb funksiyada xarici törəməni daxili funksiyanın törəməsinə vur.",
+      "description": "İç-içə iki maşın kimi düşün: əvvəl daxili qayda, sonra xarici qayda işləyir. Törəmədə hər ikisinin dəyişməsini nəzərə alırıq.\n\nMürəkkəb funksiyada xarici törəməni daxili funksiyanın törəməsinə vur.",
       "formula": "(sin x)′=cos x; (cos x)′=−sin x; (tg x)′=1/cos²x; (ctg x)′=−1/sin²x; (f(g(x)))′=f′(g(x))g′(x)",
       "steps": [
         "Daxili funksiyanı müəyyən et.",
@@ -72,7 +381,7 @@ window.COURSE = {
       "id": "d4",
       "category": "Törəmə",
       "title": "Loqarifm, üstlü və tərs triqonometrik funksiyalar",
-      "description": "Törəmədə daxili funksiyanın törəməsini unutma.",
+      "description": "ln, e, sin və cos üçün fərqli törəmə qaydaları var. Əvvəl sadə düsturu seç, sonra varsa daxili ifadənin törəməsinə vur.\n\nTörəmədə daxili funksiyanın törəməsini unutma.",
       "formula": "(ln x)′=1/x; (eˣ)′=eˣ; (arctg x)′=1/(1+x²); (arcsin x)′=1/√(1−x²)",
       "steps": [
         "Funksiyanın növünü seç.",
@@ -95,7 +404,7 @@ window.COURSE = {
       "id": "d5",
       "category": "Törəmə",
       "title": "Toxunan, sürət və təcil",
-      "description": "Toxunanın meyli f′(x₀)-dır. S(t) mövqedirsə sürət S′(t), təcil S″(t)-dir.",
+      "description": "Yolun müəyyən anda nə qədər dik olduğunu toxunan xətt göstərir. Yolun zamana görə törəməsi sürət, sürətin törəməsi təcildir.\n\nToxunanın meyli f′(x₀)-dır. S(t) mövqedirsə sürət S′(t), təcil S″(t)-dir.",
       "formula": "y=f(x₀)+f′(x₀)(x−x₀); v=S′(t); a=S″(t)",
       "steps": [
         "Nöqtədə funksiyanın qiymətini tap.",
@@ -116,7 +425,7 @@ window.COURSE = {
       "id": "i1",
       "category": "İnteqral",
       "title": "Qeyri-müəyyən inteqral",
-      "description": "İnteqral törəmənin tərs əməlidir. F′(x)=f(x) olarsa F(x) ibtidai funksiyadır.",
+      "description": "Törəmə irəli addımdır, inteqral geri addım. 2x törəməsini verən funksiyanı axtarırıq: x². Sabit ədədlərin törəməsi sıfır olduğundan +C əlavə edirik.\n\nİnteqral törəmənin tərs əməlidir. F′(x)=f(x) olarsa F(x) ibtidai funksiyadır.",
       "formula": "∫f(x)dx=F(x)+C; ∫(af+bg)dx=a∫f dx+b∫g dx",
       "steps": [
         "İfadəni sadələşdir.",
@@ -139,7 +448,7 @@ window.COURSE = {
       "id": "i2",
       "category": "İnteqral",
       "title": "Əsas inteqral cədvəli",
-      "description": "Ən çox lazım olan inteqralları tanı. Qüvvət qaydasında n≠−1, loqarifmdə x≠0.",
+      "description": "İnteqral cədvəli törəmə cədvəlinin tərs istiqamətidir. Qüvvət qaydasında üstü 1 artır, yeni üstə böl.\n\nƏn çox lazım olan inteqralları tanı. Qüvvət qaydasında n≠−1, loqarifmdə x≠0.",
       "formula": "∫xⁿdx=xⁿ⁺¹/(n+1)+C; ∫dx/x=ln|x|+C; ∫eˣdx=eˣ+C; ∫cos x dx=sin x+C; ∫sin x dx=−cos x+C; ∫dx/cos²x=tg x+C; ∫dx/sin²x=−ctg x+C; ∫dx/(1+x²)=arctg x+C",
       "steps": [
         "Qüvvət −1 olduqda loqarifm yaz.",
@@ -162,7 +471,7 @@ window.COURSE = {
       "id": "i3",
       "category": "İnteqral",
       "title": "Dəyişənin əvəz edilməsi",
-      "description": "Daxili funksiya və onun törəməsi inteqralda görünürsə əvəzetmə üsulu rahatdır.",
+      "description": "Uzun ifadəyə müvəqqəti qısa ad veririk. Məsələn, x²+1 yerinə u yazmaq hesablamanı sadələşdirir.\n\nDaxili funksiya və onun törəməsi inteqralda görünürsə əvəzetmə üsulu rahatdır.",
       "formula": "u=g(x); du=g′(x)dx; ∫f(g(x))g′(x)dx=∫f(u)du",
       "steps": [
         "u seç.",
@@ -186,7 +495,7 @@ window.COURSE = {
       "id": "i4",
       "category": "İnteqral",
       "title": "Hissə-hissə inteqrallama",
-      "description": "Hasilin törəməsindən alınan üsuldur. Bir vuruğun törəməsi sadələşirsə faydalıdır.",
+      "description": "İki funksiyanın hasili ilə qarşılaşanda bəzən birini törəməyə, digərini inteqrala göndərmək işi asanlaşdırır.\n\nHasilin törəməsindən alınan üsuldur. Bir vuruğun törəməsi sadələşirsə faydalıdır.",
       "formula": "∫u dv=uv−∫v du",
       "steps": [
         "u və dv seç.",
@@ -209,7 +518,7 @@ window.COURSE = {
       "id": "o1",
       "category": "Diferensial tənlik",
       "title": "Diferensial tənlik və tərtib",
-      "description": "Axtarılan funksiya törəməsi və ya diferensialı ilə tənlikdə iştirak edirsə diferensial tənlikdir. Ən yüksək törəmənin tərtibi tənliyin tərtibidir.",
+      "description": "Burada naməlum təkcə bir ədəd deyil, bütöv funksiyadır. Məsələn, y′=2x verilirsə hansı y-nin törəməsi 2x-dir sualına cavab axtarırıq.\n\nAxtarılan funksiya törəməsi və ya diferensialı ilə tənlikdə iştirak edirsə diferensial tənlikdir. Ən yüksək törəmənin tərtibi tənliyin tərtibidir.",
       "formula": "F(x,y,y′,…,y⁽ⁿ⁾)=0",
       "steps": [
         "Axtarılan funksiyanı tap.",
@@ -231,7 +540,7 @@ window.COURSE = {
       "id": "o2",
       "category": "Diferensial tənlik",
       "title": "Törəməsinə görə həll edilmiş tənlik",
-      "description": "y′ yalnız x-dən asılıdırsa birbaşa inteqralla.",
+      "description": "y′=f(x) görürsənsə, birinci addım sağ tərəfin inteqralını almaqdır.\n\ny′ yalnız x-dən asılıdırsa birbaşa inteqralla.",
       "formula": "y′=f(x) ⇒ y=∫f(x)dx",
       "steps": [
         "y′-ni ayır.",
@@ -253,7 +562,7 @@ window.COURSE = {
       "id": "o3",
       "category": "Diferensial tənlik",
       "title": "Dəyişənlərinə ayrılmış və ayrıla bilən tənliklər",
-      "description": "x-ləri dx tərəfinə, y-ləri dy tərəfinə yığ. Bölmədən əvvəl sıfır olan vuruqları ayrıca yoxla.",
+      "description": "x-ləri bir tərəfə, y-ləri o biri tərəfə yığırıq. Sonra hər iki tərəfi inteqrallayırıq.\n\nx-ləri dx tərəfinə, y-ləri dy tərəfinə yığ. Bölmədən əvvəl sıfır olan vuruqları ayrıca yoxla.",
       "formula": "y′=f(x)g(y) ⇒ dy/g(y)=f(x)dx",
       "steps": [
         "dy/dx yaz.",
@@ -278,7 +587,7 @@ window.COURSE = {
       "id": "o4",
       "category": "Diferensial tənlik",
       "title": "Koşi məsələsi — xüsusi həll",
-      "description": "Ümumi həlli tapdıqdan sonra başlanğıc şərtdən sabiti hesabla. Həndəsi olaraq verilmiş nöqtədən keçən inteqral əyrisi seçilir.",
+      "description": "Ümumi həldə +C bir neçə mümkün funksiyanı göstərir. Verilən nöqtədən keçən birini seçmək üçün C-ni tapırıq.\n\nÜmumi həlli tapdıqdan sonra başlanğıc şərtdən sabiti hesabla. Həndəsi olaraq verilmiş nöqtədən keçən inteqral əyrisi seçilir.",
       "formula": "y(x₀)=y₀; F(x₀,y₀)=C",
       "steps": [
         "Ümumi həlli tap.",
@@ -302,7 +611,7 @@ window.COURSE = {
       "id": "o5",
       "category": "Diferensial tənlik",
       "title": "Əyrilər ailəsindən tənlik qurmaq",
-      "description": "Verilmiş funksiyalar ailəsində ixtiyari C sabitini törəmə alaraq yox et.",
+      "description": "Bu dəfə həll verilmişdir, tənliyi axtarırıq. Törəmə alaraq C sabitini aradan qaldırırıq.\n\nVerilmiş funksiyalar ailəsində ixtiyari C sabitini törəmə alaraq yox et.",
       "formula": "y=Cx³ ⇒ y′=3Cx² ⇒ xy′=3y",
       "steps": [
         "x-ə görə törəmə al.",
@@ -326,7 +635,7 @@ window.COURSE = {
       "id": "o6",
       "category": "Diferensial tənlik",
       "title": "Bircins diferensial tənlik",
-      "description": "Sağ tərəf y/x nisbətindən asılıdırsa y=ux əvəzetməsi tətbiq olunur.",
+      "description": "x və y birlikdə olanda bəzən y/x nisbətinə yeni ad veririk. Bu üsul yalnız uyğun bircins tənliklərdə işləyir.\n\nSağ tərəf y/x nisbətindən asılıdırsa y=ux əvəzetməsi tətbiq olunur.",
       "formula": "y′=F(y/x); y=ux; y′=u+xu′",
       "steps": [
         "y=ux əvəz et.",
@@ -350,7 +659,7 @@ window.COURSE = {
       "id": "o7",
       "category": "Diferensial tənlik",
       "title": "Xətti tənlik — Laqranj üsulu",
-      "description": "İxtiyari sabitin variasiyası: əvvəl bircins tənliyi həll et, sonra sabiti funksiyaya çevir.",
+      "description": "Əvvəl sağ tərəfi sıfır qəbul edib daha sadə tənliyi həll edirik. Sonra sabiti dəyişən funksiya ilə əvəz edirik.\n\nİxtiyari sabitin variasiyası: əvvəl bircins tənliyi həll et, sonra sabiti funksiyaya çevir.",
       "formula": "y′+p(x)y=q(x); y=C(x)e^(−∫p dx)",
       "steps": [
         "y′+py=0 üçün y=Ce^(−∫p dx) tap.",
@@ -375,7 +684,7 @@ window.COURSE = {
       "id": "o8",
       "category": "Diferensial tənlik",
       "title": "Xətti tənlik — Bernulli üsulu",
-      "description": "Xətti tənlikdə y=uv əvəz etməsi ilə bir vuruğu elə seçirik ki, v′+pv=0 olsun. Bu Bernulli tənliyindən fərqli üsuldur.",
+      "description": "Naməlum funksiyanı iki funksiyanın hasili kimi yazırıq: y=u·v. Sonra törəmə qaydasından istifadə edirik.\n\nXətti tənlikdə y=uv əvəz etməsi ilə bir vuruğu elə seçirik ki, v′+pv=0 olsun. Bu Bernulli tənliyindən fərqli üsuldur.",
       "formula": "y=uv; y′=u′v+uv′; v′+pv=0; u′v=q",
       "steps": [
         "y=uv yaz.",
@@ -399,7 +708,7 @@ window.COURSE = {
       "id": "o9",
       "category": "Diferensial tənlik",
       "title": "Xətti tənlik — Eyler üsulu",
-      "description": "Tənliyi inteqrallayıcı vuruğa vurub sol tərəfi hasilin törəməsi kimi yaz.",
+      "description": "Tənliyi elə bir vuruğa vururuq ki, sol tərəf bütöv bir hasilin törəməsinə çevrilsin.\n\nTənliyi inteqrallayıcı vuruğa vurub sol tərəfi hasilin törəməsi kimi yaz.",
       "formula": "μ=e^(∫p dx); (μy)′=μq; y=(∫μq dx+C)/μ",
       "steps": [
         "p(x)-i müəyyən et.",
@@ -423,7 +732,7 @@ window.COURSE = {
       "id": "o10",
       "category": "Diferensial tənlik",
       "title": "Bernulli tənliyi",
-      "description": "y′+py=qyⁿ, n≠0,1 olduqda z=y^(1−n) əvəz etməsi xətti tənlik yaradır.",
+      "description": "y-nin qüvvəti tənlikdə işi çətinləşdirir. Uyğun əvəzləmə ilə onu xətti tənliyə çeviririk.\n\ny′+py=qyⁿ, n≠0,1 olduqda z=y^(1−n) əvəz etməsi xətti tənlik yaradır.",
       "formula": "z′+(1−n)pz=(1−n)q",
       "steps": [
         "yⁿ-ə bölməzdən əvvəl y=0 həllini yoxla.",
@@ -448,7 +757,7 @@ window.COURSE = {
       "id": "o11",
       "category": "Diferensial tənlik",
       "title": "Tam diferensial tənlik",
-      "description": "Mdx+Ndy=0 tamdırsa M=Fₓ və N=Fᵧ. Sadə əlaqəli oblastda Mᵧ=Nₓ şərti kifayətdir.",
+      "description": "İki ifadə eyni gizli funksiyanın x və y üzrə törəmələridirsə, həmin funksiyanı tapıb sabitə bərabər edirik.\n\nMdx+Ndy=0 tamdırsa M=Fₓ və N=Fᵧ. Sadə əlaqəli oblastda Mᵧ=Nₓ şərti kifayətdir.",
       "formula": "Mᵧ=Nₓ ⇒ F(x,y)=C",
       "steps": [
         "Mᵧ və Nₓ hesabla.",
@@ -472,7 +781,7 @@ window.COURSE = {
       "id": "o12",
       "category": "Diferensial tənlik",
       "title": "İnteqrallayıcı vuruq",
-      "description": "Tam olmayan tənliyi uyğun μ ilə vurub tam tənliyə çevirmək mümkündür.",
+      "description": "Tam olmayan bəzi tənlikləri uyğun vuruqla vuranda tam tənliyə çevirmək olur.\n\nTam olmayan tənliyi uyğun μ ilə vurub tam tənliyə çevirmək mümkündür.",
       "formula": "μ(x)=exp(∫(Mᵧ−Nₓ)/N dx), nisbət yalnız x-dən asılıdırsa",
       "steps": [
         "Mᵧ−Nₓ fərqini tap.",
@@ -496,7 +805,7 @@ window.COURSE = {
       "id": "a1",
       "category": "İrəli mövzular",
       "title": "Həndəsi məna və Koşi teoremi",
-      "description": "y′=f(x,y) hər nöqtədə inteqral əyrisinin meylini göstərir. f və fᵧ başlanğıc nöqtəsinin ətrafında kəsilməzdirsə lokal həll var və yeganədir.",
+      "description": "Hər nöqtədə tənliyin verdiyi meylə bax. Həll əyrisi bu meyllərə uyğun hərəkət edir.\n\ny′=f(x,y) hər nöqtədə inteqral əyrisinin meylini göstərir. f və fᵧ başlanğıc nöqtəsinin ətrafında kəsilməzdirsə lokal həll var və yeganədir.",
       "formula": "y′=f(x,y), y(x₀)=y₀",
       "steps": [
         "Başlanğıc nöqtəni tap.",
@@ -518,7 +827,7 @@ window.COURSE = {
       "id": "a2",
       "category": "İrəli mövzular",
       "title": "Diferensial tənliyə gətirilən məsələlər",
-      "description": "Hərəkət, soyuma və radioaktiv parçalanma kimi proseslər diferensial tənliklə ifadə olunur.",
+      "description": "Soyuyan çay, hərəkət edən maşın və artan əhali kimi dəyişən proseslər törəmə ilə təsvir oluna bilər.\n\nHərəkət, soyuma və radioaktiv parçalanma kimi proseslər diferensial tənliklə ifadə olunur.",
       "formula": "v=dx/dt; a=d²x/dt²; T′=k(T−Tₐ); m′=−km",
       "steps": [
         "Dəyişən funksiyanı müəyyən et.",
@@ -540,7 +849,7 @@ window.COURSE = {
       "id": "a3",
       "category": "İrəli mövzular",
       "title": "Laqranj və Klero tənlikləri",
-      "description": "Laqranj tənliyində p=y′ götürülür; Klero onun xüsusi formasıdır.",
+      "description": "Törəməyə p adı veririk. Bu xüsusi tənliklərdə x və y-ni p ilə ifadə etmək işi asanlaşdıra bilər.\n\nLaqranj tənliyində p=y′ götürülür; Klero onun xüsusi formasıdır.",
       "formula": "Laqranj: y=xφ(p)+ψ(p); Klero: y=xp+ψ(p)",
       "steps": [
         "p=y′ işarə et.",
@@ -564,7 +873,7 @@ window.COURSE = {
       "id": "a4",
       "category": "İrəli mövzular",
       "title": "Yüksəktərtibli tənlik və tərtibin azaldılması",
-      "description": "İkinci və daha yüksək törəmələr iştirak edir. y aşkar iştirak etmirsə p=y′ əvəz etməsi tərtibi azalda bilər.",
+      "description": "İkinci törəməni birinci törəməyə gətirmək üçün yeni funksiya daxil edirik. Beləcə mürəkkəb məsələ kiçilir.\n\nİkinci və daha yüksək törəmələr iştirak edir. y aşkar iştirak etmirsə p=y′ əvəz etməsi tərtibi azalda bilər.",
       "formula": "y″=p′; y′=p; y=∫p dx",
       "steps": [
         "Ən yüksək törəməni tap.",
@@ -587,7 +896,7 @@ window.COURSE = {
       "id": "a5",
       "category": "İrəli mövzular",
       "title": "Sabit əmsallı ikitərtibli xətti bircins tənlik",
-      "description": "Xarakteristik tənliyin kökləri ümumi həllin formasını müəyyən edir.",
+      "description": "y″, y′ və y eyni tənlikdədirsə, uyğun sabit əmsallı xətti bircins halda xarakteristik kvadrat tənlik qururuq.\n\nXarakteristik tənliyin kökləri ümumi həllin formasını müəyyən edir.",
       "formula": "ay″+by′+cy=0 ⇒ ar²+br+c=0",
       "steps": [
         "Xarakteristik tənliyi qur.",
@@ -608,6 +917,369 @@ window.COURSE = {
     }
   ],
   "questions": [
+    {
+      "id": "P-b1",
+      "category": "Riyazi baza",
+      "prompt": "4 + 3 × 2 = ?",
+      "answer": "10",
+      "steps": [
+        "3 × 2 = 6",
+        "4 + 6 = 10"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b1"
+    },
+    {
+      "id": "P-b2",
+      "category": "Riyazi baza",
+      "prompt": "2(3+4) = ?",
+      "answer": "14",
+      "steps": [
+        "3+4=7",
+        "2×7=14"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b2"
+    },
+    {
+      "id": "P-b3",
+      "category": "Riyazi baza",
+      "prompt": "1/3 + 1/6 = ?",
+      "answer": "1/2",
+      "steps": [
+        "1/3 = 2/6",
+        "2/6+1/6=3/6=1/2"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b3"
+    },
+    {
+      "id": "P-b4",
+      "category": "Riyazi baza",
+      "prompt": "x⁷/x³ = ? (x≠0)",
+      "answer": "x⁴",
+      "steps": [
+        "7−3=4",
+        "x⁴"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b4"
+    },
+    {
+      "id": "P-b5",
+      "category": "Riyazi baza",
+      "prompt": "√49 = ?",
+      "answer": "7",
+      "steps": [
+        "7×7=49"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b5"
+    },
+    {
+      "id": "P-b6",
+      "category": "Riyazi baza",
+      "prompt": "3x+6=15",
+      "answer": "x=3",
+      "steps": [
+        "3x=9",
+        "x=3"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b6"
+    },
+    {
+      "id": "P-b7",
+      "category": "Riyazi baza",
+      "prompt": "ln 1 = ?",
+      "answer": "0",
+      "steps": [
+        "e⁰=1",
+        "ln 1=0"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b7"
+    },
+    {
+      "id": "P-b8",
+      "category": "Riyazi baza",
+      "prompt": "sin²x+cos²x = ?",
+      "answer": "1",
+      "steps": [
+        "Əsas triqonometrik eynilikdir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b8"
+    },
+    {
+      "id": "P-f1",
+      "category": "Funksiya",
+      "prompt": "f(x)=x²+1, f(4)=?",
+      "answer": "17",
+      "steps": [
+        "4²=16",
+        "16+1=17"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f1"
+    },
+    {
+      "id": "P-f2",
+      "category": "Funksiya",
+      "prompt": "f(x)=1/(x−3) üçün hansı x olmaz?",
+      "answer": "x=3",
+      "steps": [
+        "x−3=0",
+        "x=3 məxrəci sıfır edir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f2"
+    },
+    {
+      "id": "P-f3",
+      "category": "Funksiya",
+      "prompt": "y=2x+1 qrafikində x=2 olduqda y=?",
+      "answer": "5",
+      "steps": [
+        "2×2+1=5"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f3"
+    },
+    {
+      "id": "P-f4",
+      "category": "Funksiya",
+      "prompt": "y=x² üçün x=3 olduqda y=?",
+      "answer": "9",
+      "steps": [
+        "3²=9"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f4"
+    },
+    {
+      "id": "P-l1",
+      "category": "Limit",
+      "prompt": "lim(x→3) (x+2) = ?",
+      "answer": "5",
+      "steps": [
+        "x+2 kəsilməzdir",
+        "3+2=5"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l1"
+    },
+    {
+      "id": "P-l2",
+      "category": "Limit",
+      "prompt": "Sol limit 2, sağ limit 3-dür. İki tərəfli limit varmı?",
+      "answer": "Xeyr",
+      "steps": [
+        "2≠3",
+        "Limit yoxdur."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l2"
+    },
+    {
+      "id": "P-l3",
+      "category": "Limit",
+      "prompt": "lim(x→3)(x²−9)/(x−3)=?",
+      "answer": "6",
+      "steps": [
+        "(x−3)(x+3)/(x−3)=x+3",
+        "3+3=6"
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l3"
+    },
+    {
+      "id": "P-l4",
+      "category": "Limit",
+      "prompt": "f(x)=1/x, x=0-da kəsilməzdirmi?",
+      "answer": "Xeyr",
+      "steps": [
+        "f(0) təyin olunmayıb."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l4"
+    },
+    {
+      "id": "P2-b1",
+      "category": "Riyazi baza",
+      "prompt": "8 − 2 × 3 = ?",
+      "answer": "2",
+      "steps": [
+        "Əvvəl 2×3=6, sonra 8−6=2."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b1"
+    },
+    {
+      "id": "P2-b2",
+      "category": "Riyazi baza",
+      "prompt": "−(2+3) = ?",
+      "answer": "−5",
+      "steps": [
+        "Mənfi işarəsi bütün mötərizəyə aiddir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b2"
+    },
+    {
+      "id": "P2-b3",
+      "category": "Riyazi baza",
+      "prompt": "1/2 × 1/3 = ?",
+      "answer": "1/6",
+      "steps": [
+        "1×1 / (2×3) = 1/6."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b3"
+    },
+    {
+      "id": "P2-b4",
+      "category": "Riyazi baza",
+      "prompt": "(x²)³ = ?",
+      "answer": "x⁶",
+      "steps": [
+        "Qüvvətin qüvvətində üstlər vurulur."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b4"
+    },
+    {
+      "id": "P2-b5",
+      "category": "Riyazi baza",
+      "prompt": "√81 = ?",
+      "answer": "9",
+      "steps": [
+        "9²=81."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b5"
+    },
+    {
+      "id": "P2-b6",
+      "category": "Riyazi baza",
+      "prompt": "x/2=6, x=?",
+      "answer": "12",
+      "steps": [
+        "Hər iki tərəfi 2-yə vur."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b6"
+    },
+    {
+      "id": "P2-b7",
+      "category": "Riyazi baza",
+      "prompt": "log₂16 = ?",
+      "answer": "4",
+      "steps": [
+        "2⁴=16."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b7"
+    },
+    {
+      "id": "P2-b8",
+      "category": "Riyazi baza",
+      "prompt": "cos 0 = ?",
+      "answer": "1",
+      "steps": [
+        "Sıfır bucağında kosinus 1-dir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "b8"
+    },
+    {
+      "id": "P2-f1",
+      "category": "Funksiya",
+      "prompt": "f(x)=3x, f(2)=?",
+      "answer": "6",
+      "steps": [
+        "3×2=6."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f1"
+    },
+    {
+      "id": "P2-f2",
+      "category": "Funksiya",
+      "prompt": "√(x−5) üçün x hansı şərti ödəməlidir?",
+      "answer": "x≥5",
+      "steps": [
+        "x−5≥0 olmalıdır."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f2"
+    },
+    {
+      "id": "P2-f3",
+      "category": "Funksiya",
+      "prompt": "(−2,3) nöqtəsində x neçədir?",
+      "answer": "−2",
+      "steps": [
+        "Birinci koordinat x-dir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f3"
+    },
+    {
+      "id": "P2-f4",
+      "category": "Funksiya",
+      "prompt": "Hansı üstlü funksiyadır?",
+      "answer": "2ˣ",
+      "steps": [
+        "x qüvvətin üstündədir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "f4"
+    },
+    {
+      "id": "P2-l1",
+      "category": "Limit",
+      "prompt": "lim(x→4) x² = ?",
+      "answer": "16",
+      "steps": [
+        "4²=16."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l1"
+    },
+    {
+      "id": "P2-l2",
+      "category": "Limit",
+      "prompt": "Sol və sağ limit 7-dirsə limit neçədir?",
+      "answer": "7",
+      "steps": [
+        "Eyni qiymət 7-dir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l2"
+    },
+    {
+      "id": "P2-l3",
+      "category": "Limit",
+      "prompt": "lim(x→1)(x²−1)/(x−1)=?",
+      "answer": "2",
+      "steps": [
+        "İfadə x+1-ə sadələşir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l3"
+    },
+    {
+      "id": "P2-l4",
+      "category": "Limit",
+      "prompt": "f(2)=5, lim(x→2)f(x)=4. Kəsilməzlik varmı?",
+      "answer": "Xeyr",
+      "steps": [
+        "Limit funksiya qiymətindən fərqlidir."
+      ],
+      "source": "Başlanğıc məşqi (əlavə)",
+      "lesson": "l4"
+    },
     {
       "id": "K16",
       "category": "Törəmə",
@@ -1234,6 +1906,389 @@ window.COURSE = {
     }
   ],
   "quiz": [
+    {
+      "id": "Q-b1",
+      "lesson": "b1",
+      "prompt": "4 + 3 × 2 = ?",
+      "options": [
+        "14",
+        "10",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "Vurma toplamadan əvvəl gəlir."
+    },
+    {
+      "id": "Q-b2",
+      "lesson": "b2",
+      "prompt": "2(3+4) = ?",
+      "options": [
+        "10",
+        "14",
+        "9"
+      ],
+      "correct": 1,
+      "explanation": "Mötərizə əvvəl hesablanır."
+    },
+    {
+      "id": "Q-b3",
+      "lesson": "b3",
+      "prompt": "1/3 + 1/6 = ?",
+      "options": [
+        "2/9",
+        "1/2",
+        "1/9"
+      ],
+      "correct": 1,
+      "explanation": "Ortaq məxrəc 6-dır."
+    },
+    {
+      "id": "Q-b4",
+      "lesson": "b4",
+      "prompt": "x⁷/x³ = ? (x≠0)",
+      "options": [
+        "x¹⁰",
+        "x⁴",
+        "x²¹"
+      ],
+      "correct": 1,
+      "explanation": "Bölmədə üstlər çıxılır."
+    },
+    {
+      "id": "Q-b5",
+      "lesson": "b5",
+      "prompt": "√49 = ?",
+      "options": [
+        "24.5",
+        "7",
+        "−7"
+      ],
+      "correct": 1,
+      "explanation": "Kvadrat kök mənfi olmayan qiymətdir."
+    },
+    {
+      "id": "Q-b6",
+      "lesson": "b6",
+      "prompt": "3x+6=15",
+      "options": [
+        "3",
+        "7",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "6-nı çıx, 3-ə böl."
+    },
+    {
+      "id": "Q-b7",
+      "lesson": "b7",
+      "prompt": "ln 1 = ?",
+      "options": [
+        "1",
+        "0",
+        "e"
+      ],
+      "correct": 1,
+      "explanation": "Hər müsbət əsasın sıfırıncı qüvvəti 1-dir."
+    },
+    {
+      "id": "Q-b8",
+      "lesson": "b8",
+      "prompt": "sin²x+cos²x = ?",
+      "options": [
+        "0",
+        "2",
+        "1"
+      ],
+      "correct": 2,
+      "explanation": "Sinus və kosinusun kvadratlarının cəmi 1-dir."
+    },
+    {
+      "id": "Q-f1",
+      "lesson": "f1",
+      "prompt": "f(x)=x²+1, f(4)=?",
+      "options": [
+        "9",
+        "17",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "4-ü x yerinə qoyuruq."
+    },
+    {
+      "id": "Q-f2",
+      "lesson": "f2",
+      "prompt": "f(x)=1/(x−3) üçün hansı x olmaz?",
+      "options": [
+        "0",
+        "3",
+        "−3"
+      ],
+      "correct": 1,
+      "explanation": "Sıfıra bölmək olmaz."
+    },
+    {
+      "id": "Q-f3",
+      "lesson": "f3",
+      "prompt": "y=2x+1 qrafikində x=2 olduqda y=?",
+      "options": [
+        "4",
+        "5",
+        "3"
+      ],
+      "correct": 1,
+      "explanation": "Qrafikdə (2,5) nöqtəsi alınır."
+    },
+    {
+      "id": "Q-f4",
+      "lesson": "f4",
+      "prompt": "y=x² üçün x=3 olduqda y=?",
+      "options": [
+        "6",
+        "9",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "x özünə vurulur."
+    },
+    {
+      "id": "Q-l1",
+      "lesson": "l1",
+      "prompt": "lim(x→3) (x+2) = ?",
+      "options": [
+        "3",
+        "5",
+        "2"
+      ],
+      "correct": 1,
+      "explanation": "x 3-ə, x+2 isə 5-ə yaxınlaşır."
+    },
+    {
+      "id": "Q-l2",
+      "lesson": "l2",
+      "prompt": "Sol limit 2, sağ limit 3-dür. İki tərəfli limit varmı?",
+      "options": [
+        "Bəli, 2",
+        "Bəli, 3",
+        "Xeyr"
+      ],
+      "correct": 2,
+      "explanation": "Hər iki tərəf eyni qiymətə yaxınlaşmalıdır."
+    },
+    {
+      "id": "Q-l3",
+      "lesson": "l3",
+      "prompt": "lim(x→3)(x²−9)/(x−3)=?",
+      "options": [
+        "0",
+        "6",
+        "9"
+      ],
+      "correct": 1,
+      "explanation": "İxtisardan sonra x+3 qalır."
+    },
+    {
+      "id": "Q-l4",
+      "lesson": "l4",
+      "prompt": "f(x)=1/x, x=0-da kəsilməzdirmi?",
+      "options": [
+        "Bəli",
+        "Xeyr",
+        "Həmişə 0-dır"
+      ],
+      "correct": 1,
+      "explanation": "Funksiya həmin nöqtədə təyin olunmalıdır."
+    },
+    {
+      "id": "Q2-b1",
+      "lesson": "b1",
+      "prompt": "8 − 2 × 3 = ?",
+      "options": [
+        "18",
+        "2",
+        "6"
+      ],
+      "correct": 1,
+      "explanation": "Əvvəl 2×3=6, sonra 8−6=2."
+    },
+    {
+      "id": "Q2-b2",
+      "lesson": "b2",
+      "prompt": "−(2+3) = ?",
+      "options": [
+        "5",
+        "−5",
+        "1"
+      ],
+      "correct": 1,
+      "explanation": "Mənfi işarəsi bütün mötərizəyə aiddir."
+    },
+    {
+      "id": "Q2-b3",
+      "lesson": "b3",
+      "prompt": "1/2 × 1/3 = ?",
+      "options": [
+        "1/6",
+        "2/5",
+        "1/5"
+      ],
+      "correct": 0,
+      "explanation": "1×1 / (2×3) = 1/6."
+    },
+    {
+      "id": "Q2-b4",
+      "lesson": "b4",
+      "prompt": "(x²)³ = ?",
+      "options": [
+        "x⁵",
+        "x⁶",
+        "x⁸"
+      ],
+      "correct": 1,
+      "explanation": "Qüvvətin qüvvətində üstlər vurulur."
+    },
+    {
+      "id": "Q2-b5",
+      "lesson": "b5",
+      "prompt": "√81 = ?",
+      "options": [
+        "8",
+        "9",
+        "40.5"
+      ],
+      "correct": 1,
+      "explanation": "9²=81."
+    },
+    {
+      "id": "Q2-b6",
+      "lesson": "b6",
+      "prompt": "x/2=6, x=?",
+      "options": [
+        "3",
+        "8",
+        "12"
+      ],
+      "correct": 2,
+      "explanation": "Hər iki tərəfi 2-yə vur."
+    },
+    {
+      "id": "Q2-b7",
+      "lesson": "b7",
+      "prompt": "log₂16 = ?",
+      "options": [
+        "2",
+        "4",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "2⁴=16."
+    },
+    {
+      "id": "Q2-b8",
+      "lesson": "b8",
+      "prompt": "cos 0 = ?",
+      "options": [
+        "0",
+        "1",
+        "−1"
+      ],
+      "correct": 1,
+      "explanation": "Sıfır bucağında kosinus 1-dir."
+    },
+    {
+      "id": "Q2-f1",
+      "lesson": "f1",
+      "prompt": "f(x)=3x, f(2)=?",
+      "options": [
+        "5",
+        "6",
+        "9"
+      ],
+      "correct": 1,
+      "explanation": "3×2=6."
+    },
+    {
+      "id": "Q2-f2",
+      "lesson": "f2",
+      "prompt": "√(x−5) üçün x hansı şərti ödəməlidir?",
+      "options": [
+        "x≥5",
+        "x<5",
+        "x≠5"
+      ],
+      "correct": 0,
+      "explanation": "x−5≥0 olmalıdır."
+    },
+    {
+      "id": "Q2-f3",
+      "lesson": "f3",
+      "prompt": "(−2,3) nöqtəsində x neçədir?",
+      "options": [
+        "3",
+        "2",
+        "−2"
+      ],
+      "correct": 2,
+      "explanation": "Birinci koordinat x-dir."
+    },
+    {
+      "id": "Q2-f4",
+      "lesson": "f4",
+      "prompt": "Hansı üstlü funksiyadır?",
+      "options": [
+        "x²",
+        "2x+1",
+        "2ˣ"
+      ],
+      "correct": 2,
+      "explanation": "x qüvvətin üstündədir."
+    },
+    {
+      "id": "Q2-l1",
+      "lesson": "l1",
+      "prompt": "lim(x→4) x² = ?",
+      "options": [
+        "8",
+        "16",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "4²=16."
+    },
+    {
+      "id": "Q2-l2",
+      "lesson": "l2",
+      "prompt": "Sol və sağ limit 7-dirsə limit neçədir?",
+      "options": [
+        "14",
+        "0",
+        "7"
+      ],
+      "correct": 2,
+      "explanation": "Eyni qiymət 7-dir."
+    },
+    {
+      "id": "Q2-l3",
+      "lesson": "l3",
+      "prompt": "lim(x→1)(x²−1)/(x−1)=?",
+      "options": [
+        "1",
+        "2",
+        "0"
+      ],
+      "correct": 1,
+      "explanation": "İfadə x+1-ə sadələşir."
+    },
+    {
+      "id": "Q2-l4",
+      "lesson": "l4",
+      "prompt": "f(2)=5, lim(x→2)f(x)=4. Kəsilməzlik varmı?",
+      "options": [
+        "Bəli",
+        "Xeyr"
+      ],
+      "correct": 1,
+      "explanation": "Limit funksiya qiymətindən fərqlidir."
+    },
     {
       "id": "z1",
       "lesson": "d1",
@@ -1985,5 +3040,6 @@ window.COURSE = {
         }
       ]
     }
-  ]
+  ],
+  "release": 2
 };
