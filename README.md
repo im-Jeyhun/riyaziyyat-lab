@@ -44,3 +44,6 @@ Mövcud GitHub repository-də yalnız `index.html`, `styles.css`, `app.js`, `con
 
 ## v3 — Müəllim rejimi
 Mövcud faylları əvəz edin, lecture-source qovluğunu da yükləyin. Menyudan Müəllim · 1.1 seçin. lecture.js məzmun bazasıdır; lecture-ui.js təqdimat məntiqidir. Orijinal səhifələr kitabın çap səhifələridir (PDF-də +1). Özünü yoxlama sualları mənbəyə əsasən hazırlanıb, orijinal kitab sualları deyil. Analitik formalar kitabın nümunələri ilə məhdudlaşdırılıb. Kitabın paylaşılmasına icazəni yoxlayın.
+
+## v4.0 — geniş mühazirə
+17 mövzu, hər mövzu üçün geniş mənbə əsaslı izah, mərhələli həll və müstəqil çalışmalar. Rusdilli mənbənin müvafiq hissəsinin kəsimi və bütöv səhifəsi; yanaşı müqayisə rejimi. Tərcümə məna əsaslıdır, əlavə izah/həll və çalışmalar ayrıca göstərilir. Dərs məzmunu `lecture-expanded.js` faylındadır. GitHub Pages üçün ZIP içindəki faylları repository-nin ana qovluğuna çıxarın, mövcud materials qovluğunu silməyin. Kitab görüntülərinin ictimai paylaşımı üçün icazə məsələsini yoxlayın.
